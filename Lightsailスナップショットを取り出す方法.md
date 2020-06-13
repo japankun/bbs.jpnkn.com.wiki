@@ -45,7 +45,7 @@ Lightsailのインスタンス管理画面からスナップショットを開�
   >  ※料金自体は安いがブロックデバイスの無を転送することになり、転送時間が3倍ぐらいかかるのでオススメしない。
 
    ```
-   # dd if=/dev/xvdba bs=2M count=1024 | gzip -c > CentOS-512MB-Tokyo-1-0123456789.iso.gz
+   # dd if=/dev/xvdba bs=32M count=2048 | gzip -c > CentOS-512MB-Tokyo-1-0123456789.iso.gz
    ```
 
 ***
