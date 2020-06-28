@@ -3,8 +3,9 @@ Welcome to the bbs.jpnkn.com wiki!
 ## BBS.JPNKN.COMに関する質問
 
 ### どのようなサーバーを使っていますか？
-* 当サービスでは、Amazon LightsailというVPSサービスを使用しています。
-* 契約プランは20.0USD/月のプランです。
+* 当サービスでは、Amazon Lightsail という VPS サービス及び AWS 関連のサービスをメインに使用しています。
+* 当サービスでは、Google Cloud Storage というオブジェクトストレージもバックアップ用途に使用しています。
+* Amazon Lightsail の契約プランは月間 20.0USD のプランです。
 
 #### スペック詳細
 
