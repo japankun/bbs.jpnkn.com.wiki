@@ -1,1 +1,2 @@
-A
+* [Wiki HOME](https://github.com/japankun/bbs.jpnkn.com/wiki)
+* [2019年秋きゃすけっと 出品物](https://github.com/japankun/bbs.jpnkn.com/wiki/2019%E5%B9%B4%E7%A7%8B%E3%81%8D%E3%82%83%E3%81%99%E3%81%91%E3%81%A3%E3%81%A8-%E5%87%BA%E5%93%81%E7%89%A9)
