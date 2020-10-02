@@ -10,16 +10,26 @@ Welcome to the bbs.jpnkn.com wiki!
 #### スペック詳細
 
 ##### メインサーバー
-* 4GB の RAM
-* 2 の vCPU
-* 80GB の SSD
-* 4TB の データ転送送信
 
-##### APIサーバー
-* 512MB の RAM
-* 1 の vCPU
-* 20GB の SSD
-* 1TB の データ転送送信
+||スペック|
+|---|---|
+|CPU|2vCPU|
+|RAM|4096GB|
+|SSD|80GB|
+|Public IP|3.113.226.132|
+|Bandwidth|4TB/Month|
+|Zone|ap-northeast-1a|
+
+#### API-SERVER
+
+||スペック|
+|---|---|
+|CPU|1vCPU|
+|RAM|1024GB|
+|SSD|40GB|
+|Public IP|52.193.78.203|
+|Bandwidth|2TB/Month|
+|Zone|ap-northeast-1a|
 
 ### 月間の費用はどれくらいですか？
 * 2019年9月分を参考に挙げると約3.50USD(約391円)です。
