@@ -5,7 +5,7 @@ Welcome to the bbs.jpnkn.com wiki!
 ### どのようなサーバーを使っていますか？
 * 当サービスでは、Amazon Lightsail という VPS サービス及び AWS 関連のサービスをメインに使用しています。
 * 当サービスでは、Google Cloud Storage というオブジェクトストレージもバックアップ用途に使用しています。
-* Amazon Lightsail の契約プランは月間 40.0USD のプランです。
+* Amazon Lightsail の契約プランは月間 80.0USD のプランです。
 
 #### スペック詳細
 
@@ -13,11 +13,11 @@ Welcome to the bbs.jpnkn.com wiki!
 
 ||スペック|
 |---|---|
-|CPU|2vCPU Intel(R) Xeon(R) CPU E5-2686 v4 @ 2.30GHz|
-|RAM|8192GB|
-|SSD|160GB|
+|CPU|4vCPU Intel(R) Xeon(R) CPU E5-2676 v3 @ 2.40GHz|
+|RAM|16384MB|
+|SSD|320GB|
 |Public IP|3.113.226.132|
-|Bandwidth|5TB/Month|
+|Bandwidth|6TB/Month|
 |Zone|ap-northeast-1a|
 
 #### API-SERVER
@@ -25,10 +25,20 @@ Welcome to the bbs.jpnkn.com wiki!
 ||スペック|
 |---|---|
 |CPU|1vCPU Intel(R) Xeon(R) CPU E5-2686 v4 @ 2.30GHz|
-|RAM|1024GB|
+|RAM|1024MB|
 |SSD|40GB|
 |Public IP|52.193.78.203|
 |Bandwidth|2TB/Month|
+|Zone|ap-northeast-1a|
+
+#### DEV-SERVER
+
+||スペック|
+|---|---|
+|CPU|1vCPU Intel(R) Xeon(R) CPU E5-2676 v3 @ 2.40GHz|
+|RAM|512MB|
+|SSD|20GB|
+|Bandwidth|1TB/Month|
 |Zone|ap-northeast-1a|
 
 ### 月間の費用はどれくらいですか？
@@ -38,6 +48,8 @@ Welcome to the bbs.jpnkn.com wiki!
 * 2020年5月より 20.0USD(約2180円) のプランに変更しました。
 * 2020年10月2日より API サーバーを 5.0USD(約545円) のプランに変更しました。
 * 2021年3月25日より 40.0USD(約4360円) のプランに変更しました。
+* 2020年6月27日より DEV サーバー 3.5USD(約375円) を追加しました。
+* 2021年7月7日より 80.0USD(約8720円) のプランに変更しました。
 
 ### 月間のアクセス数はどれくらいですか？
 * 40万アクセスを超える日もあれば、2万アクセスほどの日もあります。
