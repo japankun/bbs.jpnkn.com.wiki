@@ -31,14 +31,14 @@ Welcome to the bbs.jpnkn.com wiki!
 |Bandwidth|2TB/Month|
 |Zone|ap-northeast-1a|
 
-#### DEV-SERVER
+#### BACKEND-SERVER
 
 ||スペック|
 |---|---|
-|CPU|1vCPU Intel(R) Xeon(R) CPU E5-2676 v3 @ 2.40GHz|
-|RAM|512MB|
-|SSD|20GB|
-|Bandwidth|1TB/Month|
+|CPU|2vCPU Intel(R) Xeon(R) Platinum 8259CL CPU @ 2.50GHz|
+|RAM|2048MB|
+|SSD|60GB|
+|Bandwidth|3TB/Month|
 |Zone|ap-northeast-1a|
 
 ### 月間の費用はどれくらいですか？
@@ -50,6 +50,7 @@ Welcome to the bbs.jpnkn.com wiki!
 * 2021年3月25日より 40.0USD(約4360円) のプランに変更しました。
 * 2020年6月27日より DEV サーバー 3.5USD(約375円) を追加しました。
 * 2021年7月7日より 80.0USD(約8720円) のプランに変更しました。
+* 2023年7月11日より DEV サーバー を廃止して BACKEND サーバー 10USD(約1383円) を追加しました。
 
 ### 月間のアクセス数はどれくらいですか？
 * 40万アクセスを超える日もあれば、2万アクセスほどの日もあります。
