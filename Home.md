@@ -13,7 +13,7 @@ Welcome to the bbs.jpnkn.com wiki!
 
 ||スペック|
 |---|---|
-|CPU|4vCPU Intel(R) Xeon(R) CPU E5-2676 v3 @ 2.40GHz|
+|CPU|4vCPU Intel(R) Xeon(R) CPU E5-2676 v3 @ 2.40GHz(t2.xlarge)|
 |RAM|16384MB|
 |SSD|320GB|
 |Public IP|3.113.226.132|
@@ -24,7 +24,7 @@ Welcome to the bbs.jpnkn.com wiki!
 
 ||スペック|
 |---|---|
-|CPU|1vCPU Intel(R) Xeon(R) CPU E5-2686 v4 @ 2.30GHz|
+|CPU|2vCPU Intel(R) Xeon(R) Platinum 8175M CPU @ 2.50GHz(t3.micro)|
 |RAM|1024MB|
 |SSD|40GB|
 |Public IP|52.193.78.203|
@@ -35,7 +35,7 @@ Welcome to the bbs.jpnkn.com wiki!
 
 ||スペック|
 |---|---|
-|CPU|2vCPU Intel(R) Xeon(R) Platinum 8259CL CPU @ 2.50GHz|
+|CPU|2vCPU Intel(R) Xeon(R) Platinum 8259CL CPU @ 2.50GHz(t3.small)|
 |RAM|2048MB|
 |SSD|60GB|
 |Bandwidth|3TB/Month|
@@ -50,9 +50,10 @@ Welcome to the bbs.jpnkn.com wiki!
 * 2021年3月25日より 40.0USD(約4360円) のプランに変更しました。
 * 2020年6月27日より DEV サーバー 3.5USD(約375円) を追加しました。
 * 2021年7月7日より 80.0USD(約8720円) のプランに変更しました。
-* 2023年7月11日より DEV サーバー を廃止して BACKEND サーバー 10USD(約1383円) を追加しました。
+* 2023年7月11日より DEV サーバー を廃止して BACKEND サーバー 10USD(約1383円) t3 ファミリーを追加しました。
+* 2023年7月24日より API サーバーを t3 ファミリーに変更しました。
 
 ### 月間のアクセス数はどれくらいですか？
 * 40万アクセスを超える日もあれば、2万アクセスほどの日もあります。
 * 純粋な読み込み回数をカウントしているのでリロードが入った時もカウントしています。
-* 過去最高のアクセス数は1日で728万0296回でした。(2023/1/3)
+* 過去最高のアクセス数は1日で9,785,420回でした。(2023/7/23)
